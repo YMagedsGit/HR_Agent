@@ -1,0 +1,1982 @@
+[
+  {
+    "job_id": "JD_DAT_JUN_001",
+    "title": "Junior Data Scientist",
+    "role": "Data Scientist",
+    "seniority": "junior",
+    "domain": "fintech",
+    "company_context": "financial technology company processing millions of transactions daily",
+    "experience_years": {
+      "min": 0,
+      "max": 2
+    },
+    "required_skills": [
+      "feature engineering",
+      "R",
+      "Python",
+      "SciPy",
+      "Seaborn",
+      "DVC",
+      "Azure ML"
+    ],
+    "preferred_skills": [
+      "hypothesis testing",
+      "statistical modeling",
+      "Plotly",
+      "Keras",
+      "MLflow",
+      "Google BigQuery",
+      "regulatory compliance (PCI-DSS)",
+      "fraud detection"
+    ],
+    "nice_to_have": [
+      "knowledge of SWIFT",
+      "experience with payment gateways",
+      "strong communication of technical findings",
+      "problem decomposition"
+    ],
+    "responsibilities": [
+      "Assist in building and evaluating predictive models",
+      "Perform exploratory data analysis on structured datasets",
+      "Support A/B test design and result interpretation",
+      "Maintain and document data science notebooks",
+      "Work closely with senior data scientists on feature engineering"
+    ],
+    "education": [
+      "BSc or equivalent in Computer Science, Engineering, or related field"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.207206Z"
+  },
+  {
+    "job_id": "JD_DAT_JUN_002",
+    "title": "Junior Data Scientist",
+    "role": "Data Scientist",
+    "seniority": "junior",
+    "domain": "healthtech",
+    "company_context": "digital health platform serving patients and clinicians",
+    "experience_years": {
+      "min": 0,
+      "max": 2
+    },
+    "required_skills": [
+      "statistical modeling",
+      "linear algebra",
+      "clustering",
+      "Keras",
+      "scikit-learn",
+      "Tableau",
+      "DVC"
+    ],
+    "preferred_skills": [
+      "probability theory",
+      "exploratory data analysis",
+      "Hugging Face Transformers",
+      "statsmodels",
+      "dbt",
+      "Apache Spark",
+      "EHR integration",
+      "patient data privacy"
+    ],
+    "nice_to_have": [
+      "HL7/FHIR experience",
+      "clinical workflow understanding",
+      "strong communication of technical findings",
+      "problem decomposition"
+    ],
+    "responsibilities": [
+      "Assist in building and evaluating predictive models",
+      "Perform exploratory data analysis on structured datasets",
+      "Support A/B test design and result interpretation",
+      "Maintain and document data science notebooks",
+      "Work closely with senior data scientists on feature engineering"
+    ],
+    "education": [
+      "BSc or equivalent in Computer Science, Engineering, or related field"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.207287Z"
+  },
+  {
+    "job_id": "JD_DAT_MID_003",
+    "title": "Mid Data Scientist",
+    "role": "Data Scientist",
+    "seniority": "mid",
+    "domain": "e-commerce",
+    "company_context": "high-traffic e-commerce platform with global operations",
+    "experience_years": {
+      "min": 3,
+      "max": 5
+    },
+    "required_skills": [
+      "data cleaning",
+      "regression analysis",
+      "A/B testing",
+      "hypothesis testing",
+      "SQL",
+      "Matplotlib",
+      "Plotly",
+      "XGBoost",
+      "MLflow",
+      "Azure ML",
+      "Airflow"
+    ],
+    "preferred_skills": [
+      "R",
+      "time-series forecasting",
+      "probability theory",
+      "SciPy",
+      "LightGBM",
+      "Jupyter Notebook",
+      "Power BI",
+      "Google BigQuery",
+      "recommendation systems",
+      "inventory optimization"
+    ],
+    "nice_to_have": [
+      "experience with Elasticsearch",
+      "personalization algorithms",
+      "strong communication of technical findings",
+      "cross-functional collaboration"
+    ],
+    "responsibilities": [
+      "Own end-to-end model development from problem framing to deployment",
+      "Design and analyze A/B experiments to drive business decisions",
+      "Collaborate with engineering to productionize models",
+      "Develop data pipelines for model training and evaluation",
+      "Communicate findings to non-technical stakeholders"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.207325Z"
+  },
+  {
+    "job_id": "JD_DAT_MID_004",
+    "title": "Mid Data Scientist",
+    "role": "Data Scientist",
+    "seniority": "mid",
+    "domain": "saas",
+    "company_context": "B2B SaaS company building developer tools",
+    "experience_years": {
+      "min": 3,
+      "max": 5
+    },
+    "required_skills": [
+      "hypothesis testing",
+      "probability theory",
+      "feature engineering",
+      "time-series forecasting",
+      "A/B testing",
+      "Keras",
+      "Matplotlib",
+      "SciPy",
+      "MLflow",
+      "Jupyter Notebook",
+      "Google BigQuery"
+    ],
+    "preferred_skills": [
+      "statistical modeling",
+      "regression analysis",
+      "R",
+      "Seaborn",
+      "pandas",
+      "Tableau",
+      "Airflow",
+      "Power BI",
+      "usage metering",
+      "API-first design"
+    ],
+    "nice_to_have": [
+      "open-source contributions",
+      "developer experience (DX) mindset",
+      "stakeholder presentation",
+      "problem decomposition"
+    ],
+    "responsibilities": [
+      "Own end-to-end model development from problem framing to deployment",
+      "Design and analyze A/B experiments to drive business decisions",
+      "Collaborate with engineering to productionize models",
+      "Develop data pipelines for model training and evaluation",
+      "Communicate findings to non-technical stakeholders"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.207352Z"
+  },
+  {
+    "job_id": "JD_DAT_SEN_005",
+    "title": "Senior Data Scientist",
+    "role": "Data Scientist",
+    "seniority": "senior",
+    "domain": "media",
+    "company_context": "digital media company with content delivery at scale",
+    "experience_years": {
+      "min": 6,
+      "max": 10
+    },
+    "required_skills": [
+      "A/B testing",
+      "statistical modeling",
+      "feature engineering",
+      "hypothesis testing",
+      "exploratory data analysis",
+      "R",
+      "Keras",
+      "statsmodels",
+      "NumPy",
+      "TensorFlow",
+      "Snowflake",
+      "DVC",
+      "Weights & Biases",
+      "dbt"
+    ],
+    "preferred_skills": [
+      "data cleaning",
+      "clustering",
+      "time-series forecasting",
+      "linear algebra",
+      "Plotly",
+      "Seaborn",
+      "LightGBM",
+      "Jupyter Notebook",
+      "Hadoop",
+      "Azure ML",
+      "streaming pipelines",
+      "engagement metrics"
+    ],
+    "nice_to_have": [
+      "experience with ad-tech",
+      "real-time analytics",
+      "cross-functional collaboration",
+      "strong communication of technical findings"
+    ],
+    "responsibilities": [
+      "Define the data science roadmap for a product area",
+      "Lead cross-functional ML initiatives from conception to production",
+      "Establish modeling standards and review practices",
+      "Mentor mid-level and junior data scientists",
+      "Engage with leadership to translate business problems into ML solutions"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [
+      "Prior experience mentoring or leading a technical team",
+      "Demonstrated influence on system-level design decisions"
+    ],
+    "generated_at": "2026-04-14T00:52:46.207393Z"
+  },
+  {
+    "job_id": "JD_DAT_SEN_006",
+    "title": "Senior Data Scientist",
+    "role": "Data Scientist",
+    "seniority": "senior",
+    "domain": "logistics",
+    "company_context": "supply chain and logistics platform optimizing global shipping",
+    "experience_years": {
+      "min": 6,
+      "max": 10
+    },
+    "required_skills": [
+      "statistical modeling",
+      "time-series forecasting",
+      "data cleaning",
+      "A/B testing",
+      "linear algebra",
+      "classification",
+      "LightGBM",
+      "statsmodels",
+      "PyTorch",
+      "NumPy",
+      "Apache Spark",
+      "Weights & Biases",
+      "DVC",
+      "Tableau"
+    ],
+    "preferred_skills": [
+      "probability theory",
+      "regression analysis",
+      "clustering",
+      "exploratory data analysis",
+      "Keras",
+      "Hugging Face Transformers",
+      "TensorFlow",
+      "Airflow",
+      "Hadoop",
+      "Snowflake",
+      "route optimization",
+      "geospatial analysis"
+    ],
+    "nice_to_have": [
+      "knowledge of supply chain KPIs",
+      "experience with ERP systems",
+      "strong communication of technical findings",
+      "problem decomposition"
+    ],
+    "responsibilities": [
+      "Define the data science roadmap for a product area",
+      "Lead cross-functional ML initiatives from conception to production",
+      "Establish modeling standards and review practices",
+      "Mentor mid-level and junior data scientists",
+      "Engage with leadership to translate business problems into ML solutions"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [
+      "Prior experience mentoring or leading a technical team",
+      "Demonstrated influence on system-level design decisions"
+    ],
+    "generated_at": "2026-04-14T00:52:46.207421Z"
+  },
+  {
+    "job_id": "JD_BAC_JUN_007",
+    "title": "Junior Backend Engineer",
+    "role": "Backend Engineer",
+    "seniority": "junior",
+    "domain": "fintech",
+    "company_context": "financial technology company processing millions of transactions daily",
+    "experience_years": {
+      "min": 0,
+      "max": 2
+    },
+    "required_skills": [
+      "concurrency",
+      "Go",
+      "authentication & authorization",
+      "Celery",
+      "Django",
+      "CI/CD pipelines",
+      "Docker"
+    ],
+    "preferred_skills": [
+      "caching strategies",
+      "NoSQL",
+      "gRPC",
+      "NestJS",
+      "Grafana",
+      "PostgreSQL",
+      "real-time processing",
+      "fraud detection"
+    ],
+    "nice_to_have": [
+      "knowledge of SWIFT",
+      "experience with payment gateways",
+      "incident response",
+      "agile/scrum collaboration"
+    ],
+    "responsibilities": [
+      "Build and maintain REST API endpoints under senior guidance",
+      "Write unit tests and contribute to integration test suites",
+      "Participate in code reviews and apply feedback",
+      "Debug production issues with team support",
+      "Contribute to technical documentation"
+    ],
+    "education": [
+      "BSc or equivalent in Computer Science, Engineering, or related field"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.207444Z"
+  },
+  {
+    "job_id": "JD_BAC_JUN_008",
+    "title": "Junior Backend Engineer",
+    "role": "Backend Engineer",
+    "seniority": "junior",
+    "domain": "healthtech",
+    "company_context": "digital health platform serving patients and clinicians",
+    "experience_years": {
+      "min": 0,
+      "max": 2
+    },
+    "required_skills": [
+      "GraphQL",
+      "Java",
+      "REST API design",
+      "Celery",
+      "Flask",
+      "Prometheus",
+      "PostgreSQL"
+    ],
+    "preferred_skills": [
+      "event-driven architecture",
+      "SQL",
+      "Spring Boot",
+      "gRPC",
+      "MongoDB",
+      "Terraform",
+      "EHR integration",
+      "HIPAA compliance"
+    ],
+    "nice_to_have": [
+      "HL7/FHIR experience",
+      "clinical workflow understanding",
+      "technical documentation",
+      "agile/scrum collaboration"
+    ],
+    "responsibilities": [
+      "Build and maintain REST API endpoints under senior guidance",
+      "Write unit tests and contribute to integration test suites",
+      "Participate in code reviews and apply feedback",
+      "Debug production issues with team support",
+      "Contribute to technical documentation"
+    ],
+    "education": [
+      "BSc or equivalent in Computer Science, Engineering, or related field"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.207469Z"
+  },
+  {
+    "job_id": "JD_BAC_MID_009",
+    "title": "Mid Backend Engineer",
+    "role": "Backend Engineer",
+    "seniority": "mid",
+    "domain": "e-commerce",
+    "company_context": "high-traffic e-commerce platform with global operations",
+    "experience_years": {
+      "min": 3,
+      "max": 5
+    },
+    "required_skills": [
+      "authentication & authorization",
+      "Go",
+      "NoSQL",
+      "event-driven architecture",
+      "Python",
+      "NestJS",
+      "gRPC",
+      "SQLAlchemy",
+      "PostgreSQL",
+      "MySQL",
+      "RabbitMQ"
+    ],
+    "preferred_skills": [
+      "microservices architecture",
+      "GraphQL",
+      "Java",
+      "Django",
+      "Express.js",
+      "Redis",
+      "Grafana",
+      "Azure",
+      "recommendation systems",
+      "search relevance"
+    ],
+    "nice_to_have": [
+      "experience with Elasticsearch",
+      "personalization algorithms",
+      "technical documentation",
+      "incident response"
+    ],
+    "responsibilities": [
+      "Design and implement scalable microservices",
+      "Own backend systems for one or more product features",
+      "Drive performance optimization and bottleneck resolution",
+      "Participate in on-call rotations and incident response",
+      "Collaborate with frontend and DevOps teams on system integration"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.207493Z"
+  },
+  {
+    "job_id": "JD_BAC_MID_010",
+    "title": "Mid Backend Engineer",
+    "role": "Backend Engineer",
+    "seniority": "mid",
+    "domain": "saas",
+    "company_context": "B2B SaaS company building developer tools",
+    "experience_years": {
+      "min": 3,
+      "max": 5
+    },
+    "required_skills": [
+      "SQL",
+      "NoSQL",
+      "Go",
+      "REST API design",
+      "message queues",
+      "NestJS",
+      "Celery",
+      "Spring Boot",
+      "Docker",
+      "Terraform",
+      "Kafka"
+    ],
+    "preferred_skills": [
+      "concurrency",
+      "system design",
+      "caching strategies",
+      "gRPC",
+      "Express.js",
+      "MySQL",
+      "Redis",
+      "Prometheus",
+      "multi-tenancy architecture",
+      "API-first design"
+    ],
+    "nice_to_have": [
+      "open-source contributions",
+      "developer experience (DX) mindset",
+      "code review discipline",
+      "incident response"
+    ],
+    "responsibilities": [
+      "Design and implement scalable microservices",
+      "Own backend systems for one or more product features",
+      "Drive performance optimization and bottleneck resolution",
+      "Participate in on-call rotations and incident response",
+      "Collaborate with frontend and DevOps teams on system integration"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.207517Z"
+  },
+  {
+    "job_id": "JD_BAC_SEN_011",
+    "title": "Senior Backend Engineer",
+    "role": "Backend Engineer",
+    "seniority": "senior",
+    "domain": "media",
+    "company_context": "digital media company with content delivery at scale",
+    "experience_years": {
+      "min": 6,
+      "max": 10
+    },
+    "required_skills": [
+      "NoSQL",
+      "Node.js",
+      "system design",
+      "message queues",
+      "Python",
+      "Java",
+      "FastAPI",
+      "Spring Boot",
+      "Django",
+      "NestJS",
+      "Azure",
+      "MySQL",
+      "AWS",
+      "Redis"
+    ],
+    "preferred_skills": [
+      "SQL",
+      "authentication & authorization",
+      "REST API design",
+      "event-driven architecture",
+      "Express.js",
+      "SQLAlchemy",
+      "Celery",
+      "RabbitMQ",
+      "Terraform",
+      "GCP",
+      "content delivery networks",
+      "engagement metrics"
+    ],
+    "nice_to_have": [
+      "experience with ad-tech",
+      "real-time analytics",
+      "code review discipline",
+      "incident response"
+    ],
+    "responsibilities": [
+      "Lead system design for new platform capabilities",
+      "Define backend architecture standards and best practices",
+      "Drive technical decision-making in cross-team projects",
+      "Mentor and grow a team of backend engineers",
+      "Partner with product and engineering leadership on roadmap planning"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [
+      "Prior experience mentoring or leading a technical team",
+      "Demonstrated influence on system-level design decisions"
+    ],
+    "generated_at": "2026-04-14T00:52:46.207544Z"
+  },
+  {
+    "job_id": "JD_BAC_SEN_012",
+    "title": "Senior Backend Engineer",
+    "role": "Backend Engineer",
+    "seniority": "senior",
+    "domain": "logistics",
+    "company_context": "supply chain and logistics platform optimizing global shipping",
+    "experience_years": {
+      "min": 6,
+      "max": 10
+    },
+    "required_skills": [
+      "microservices architecture",
+      "GraphQL",
+      "event-driven architecture",
+      "authentication & authorization",
+      "SQL",
+      "Python",
+      "Django",
+      "FastAPI",
+      "Celery",
+      "gRPC",
+      "Azure",
+      "CI/CD pipelines",
+      "GitHub Actions",
+      "MySQL"
+    ],
+    "preferred_skills": [
+      "REST API design",
+      "message queues",
+      "Go",
+      "NoSQL",
+      "SQLAlchemy",
+      "Spring Boot",
+      "NestJS",
+      "Redis",
+      "RabbitMQ",
+      "AWS",
+      "route optimization",
+      "geospatial analysis"
+    ],
+    "nice_to_have": [
+      "knowledge of supply chain KPIs",
+      "experience with ERP systems",
+      "agile/scrum collaboration",
+      "incident response"
+    ],
+    "responsibilities": [
+      "Lead system design for new platform capabilities",
+      "Define backend architecture standards and best practices",
+      "Drive technical decision-making in cross-team projects",
+      "Mentor and grow a team of backend engineers",
+      "Partner with product and engineering leadership on roadmap planning"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [
+      "Prior experience mentoring or leading a technical team",
+      "Demonstrated influence on system-level design decisions"
+    ],
+    "generated_at": "2026-04-14T00:52:46.207570Z"
+  },
+  {
+    "job_id": "JD_ML _JUN_013",
+    "title": "Junior ML Engineer",
+    "role": "ML Engineer",
+    "seniority": "junior",
+    "domain": "fintech",
+    "company_context": "financial technology company processing millions of transactions daily",
+    "experience_years": {
+      "min": 0,
+      "max": 2
+    },
+    "required_skills": [
+      "machine learning",
+      "Python",
+      "data pipelines",
+      "ONNX Runtime",
+      "PyTorch",
+      "Docker",
+      "Weights & Biases"
+    ],
+    "preferred_skills": [
+      "model optimization",
+      "distributed training",
+      "vLLM",
+      "Triton",
+      "Apache Spark",
+      "Vertex AI",
+      "fraud detection",
+      "real-time processing"
+    ],
+    "nice_to_have": [
+      "knowledge of SWIFT",
+      "experience with payment gateways",
+      "documentation of experiments",
+      "research-to-production translation"
+    ],
+    "responsibilities": [
+      "Support deployment of ML models to staging environments",
+      "Build data preprocessing pipelines under senior guidance",
+      "Monitor model performance dashboards",
+      "Write tests for ML training and inference code"
+    ],
+    "education": [
+      "BSc or equivalent in Computer Science, Engineering, or related field"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.207595Z"
+  },
+  {
+    "job_id": "JD_ML _JUN_014",
+    "title": "Junior ML Engineer",
+    "role": "ML Engineer",
+    "seniority": "junior",
+    "domain": "healthtech",
+    "company_context": "digital health platform serving patients and clinicians",
+    "experience_years": {
+      "min": 0,
+      "max": 2
+    },
+    "required_skills": [
+      "ONNX",
+      "model optimization",
+      "TensorRT",
+      "Triton",
+      "scikit-learn",
+      "FastAPI",
+      "Kafka"
+    ],
+    "preferred_skills": [
+      "feature stores",
+      "data pipelines",
+      "Hugging Face",
+      "TensorFlow",
+      "DVC",
+      "Weights & Biases",
+      "HIPAA compliance",
+      "patient data privacy"
+    ],
+    "nice_to_have": [
+      "HL7/FHIR experience",
+      "clinical workflow understanding",
+      "cost optimization mindset",
+      "research-to-production translation"
+    ],
+    "responsibilities": [
+      "Support deployment of ML models to staging environments",
+      "Build data preprocessing pipelines under senior guidance",
+      "Monitor model performance dashboards",
+      "Write tests for ML training and inference code"
+    ],
+    "education": [
+      "BSc or equivalent in Computer Science, Engineering, or related field"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.207616Z"
+  },
+  {
+    "job_id": "JD_ML _MID_015",
+    "title": "Mid ML Engineer",
+    "role": "ML Engineer",
+    "seniority": "mid",
+    "domain": "e-commerce",
+    "company_context": "high-traffic e-commerce platform with global operations",
+    "experience_years": {
+      "min": 3,
+      "max": 5
+    },
+    "required_skills": [
+      "Python",
+      "GPU programming",
+      "TensorRT",
+      "distributed training",
+      "data pipelines",
+      "Hugging Face",
+      "PyTorch",
+      "TensorFlow",
+      "MLflow",
+      "Docker",
+      "Prometheus"
+    ],
+    "preferred_skills": [
+      "model deployment",
+      "model optimization",
+      "model monitoring",
+      "Ray",
+      "XGBoost",
+      "Apache Spark",
+      "Kubernetes",
+      "Weights & Biases",
+      "inventory optimization",
+      "search relevance"
+    ],
+    "nice_to_have": [
+      "experience with Elasticsearch",
+      "personalization algorithms",
+      "cost optimization mindset",
+      "research-to-production translation"
+    ],
+    "responsibilities": [
+      "Own the deployment and monitoring of ML models in production",
+      "Build and maintain feature pipelines for model training",
+      "Optimize model inference latency and throughput",
+      "Collaborate with data scientists to bridge research and production"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.207642Z"
+  },
+  {
+    "job_id": "JD_ML _MID_016",
+    "title": "Mid ML Engineer",
+    "role": "ML Engineer",
+    "seniority": "mid",
+    "domain": "saas",
+    "company_context": "B2B SaaS company building developer tools",
+    "experience_years": {
+      "min": 3,
+      "max": 5
+    },
+    "required_skills": [
+      "data pipelines",
+      "feature stores",
+      "quantization",
+      "MLOps",
+      "model optimization",
+      "scikit-learn",
+      "Hugging Face",
+      "Triton",
+      "AWS SageMaker",
+      "Apache Spark",
+      "Docker"
+    ],
+    "preferred_skills": [
+      "Python",
+      "model monitoring",
+      "TensorRT",
+      "XGBoost",
+      "PyTorch",
+      "MLflow",
+      "FastAPI",
+      "DVC",
+      "usage metering",
+      "API-first design"
+    ],
+    "nice_to_have": [
+      "open-source contributions",
+      "developer experience (DX) mindset",
+      "cross-team collaboration with data scientists",
+      "documentation of experiments"
+    ],
+    "responsibilities": [
+      "Own the deployment and monitoring of ML models in production",
+      "Build and maintain feature pipelines for model training",
+      "Optimize model inference latency and throughput",
+      "Collaborate with data scientists to bridge research and production"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.207667Z"
+  },
+  {
+    "job_id": "JD_ML _SEN_017",
+    "title": "Senior ML Engineer",
+    "role": "ML Engineer",
+    "seniority": "senior",
+    "domain": "media",
+    "company_context": "digital media company with content delivery at scale",
+    "experience_years": {
+      "min": 6,
+      "max": 10
+    },
+    "required_skills": [
+      "machine learning",
+      "MLOps",
+      "quantization",
+      "model optimization",
+      "model deployment",
+      "TensorRT",
+      "ONNX Runtime",
+      "Triton",
+      "PyTorch",
+      "LangChain",
+      "Vertex AI",
+      "DVC",
+      "Grafana",
+      "Docker"
+    ],
+    "preferred_skills": [
+      "distributed training",
+      "A/B testing for ML",
+      "Python",
+      "feature stores",
+      "vLLM",
+      "XGBoost",
+      "Hugging Face",
+      "Airflow",
+      "Kafka",
+      "FastAPI",
+      "content delivery networks",
+      "streaming pipelines"
+    ],
+    "nice_to_have": [
+      "experience with ad-tech",
+      "real-time analytics",
+      "cross-team collaboration with data scientists",
+      "cost optimization mindset"
+    ],
+    "responsibilities": [
+      "Design the end-to-end MLOps platform architecture",
+      "Drive model efficiency initiatives (quantization, distillation)",
+      "Establish ML engineering standards across teams",
+      "Mentor ML engineers and guide technical decisions"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [
+      "Prior experience mentoring or leading a technical team",
+      "Demonstrated influence on system-level design decisions"
+    ],
+    "generated_at": "2026-04-14T00:52:46.207692Z"
+  },
+  {
+    "job_id": "JD_ML _SEN_018",
+    "title": "Senior ML Engineer",
+    "role": "ML Engineer",
+    "seniority": "senior",
+    "domain": "logistics",
+    "company_context": "supply chain and logistics platform optimizing global shipping",
+    "experience_years": {
+      "min": 6,
+      "max": 10
+    },
+    "required_skills": [
+      "data pipelines",
+      "model optimization",
+      "distributed training",
+      "TensorRT",
+      "model monitoring",
+      "Python",
+      "TensorFlow",
+      "scikit-learn",
+      "Triton",
+      "PyTorch",
+      "Kubernetes",
+      "Apache Spark",
+      "MLflow",
+      "DVC"
+    ],
+    "preferred_skills": [
+      "MLOps",
+      "GPU programming",
+      "quantization",
+      "ONNX",
+      "vLLM",
+      "XGBoost",
+      "Hugging Face",
+      "Weights & Biases",
+      "Kafka",
+      "Prometheus",
+      "route optimization",
+      "geospatial analysis"
+    ],
+    "nice_to_have": [
+      "knowledge of supply chain KPIs",
+      "experience with ERP systems",
+      "cost optimization mindset",
+      "documentation of experiments"
+    ],
+    "responsibilities": [
+      "Design the end-to-end MLOps platform architecture",
+      "Drive model efficiency initiatives (quantization, distillation)",
+      "Establish ML engineering standards across teams",
+      "Mentor ML engineers and guide technical decisions"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [
+      "Prior experience mentoring or leading a technical team",
+      "Demonstrated influence on system-level design decisions"
+    ],
+    "generated_at": "2026-04-14T00:52:46.207725Z"
+  },
+  {
+    "job_id": "JD_FRO_JUN_019",
+    "title": "Junior Frontend Engineer",
+    "role": "Frontend Engineer",
+    "seniority": "junior",
+    "domain": "fintech",
+    "company_context": "financial technology company processing millions of transactions daily",
+    "experience_years": {
+      "min": 0,
+      "max": 2
+    },
+    "required_skills": [
+      "component architecture",
+      "HTML5",
+      "web performance optimization",
+      "Vue.js",
+      "React",
+      "Figma",
+      "Git"
+    ],
+    "preferred_skills": [
+      "JavaScript",
+      "cross-browser compatibility",
+      "Tailwind CSS",
+      "Playwright",
+      "PostCSS",
+      "Vite",
+      "regulatory compliance (PCI-DSS)",
+      "real-time processing"
+    ],
+    "nice_to_have": [
+      "knowledge of SWIFT",
+      "experience with payment gateways",
+      "pixel-perfect implementation",
+      "design collaboration"
+    ],
+    "responsibilities": [
+      "Implement UI components from Figma designs",
+      "Fix UI bugs and improve accessibility",
+      "Write unit tests for React components",
+      "Collaborate with designers and backend engineers"
+    ],
+    "education": [
+      "BSc or equivalent in Computer Science, Engineering, or related field"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.207768Z"
+  },
+  {
+    "job_id": "JD_FRO_JUN_020",
+    "title": "Junior Frontend Engineer",
+    "role": "Frontend Engineer",
+    "seniority": "junior",
+    "domain": "healthtech",
+    "company_context": "digital health platform serving patients and clinicians",
+    "experience_years": {
+      "min": 0,
+      "max": 2
+    },
+    "required_skills": [
+      "HTML5",
+      "GraphQL clients",
+      "web performance optimization",
+      "React",
+      "Vue.js",
+      "Sentry",
+      "Git"
+    ],
+    "preferred_skills": [
+      "component architecture",
+      "responsive design",
+      "styled-components",
+      "Angular",
+      "Vite",
+      "Vercel",
+      "HIPAA compliance",
+      "EHR integration"
+    ],
+    "nice_to_have": [
+      "HL7/FHIR experience",
+      "clinical workflow understanding",
+      "pixel-perfect implementation",
+      "design collaboration"
+    ],
+    "responsibilities": [
+      "Implement UI components from Figma designs",
+      "Fix UI bugs and improve accessibility",
+      "Write unit tests for React components",
+      "Collaborate with designers and backend engineers"
+    ],
+    "education": [
+      "BSc or equivalent in Computer Science, Engineering, or related field"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.207788Z"
+  },
+  {
+    "job_id": "JD_FRO_MID_021",
+    "title": "Mid Frontend Engineer",
+    "role": "Frontend Engineer",
+    "seniority": "mid",
+    "domain": "e-commerce",
+    "company_context": "high-traffic e-commerce platform with global operations",
+    "experience_years": {
+      "min": 3,
+      "max": 5
+    },
+    "required_skills": [
+      "cross-browser compatibility",
+      "accessibility (WCAG)",
+      "responsive design",
+      "CSS3",
+      "component architecture",
+      "React",
+      "Storybook",
+      "Nuxt",
+      "CI/CD",
+      "Git",
+      "Figma"
+    ],
+    "preferred_skills": [
+      "GraphQL clients",
+      "JavaScript",
+      "HTML5",
+      "Redux",
+      "Vitest",
+      "Chrome DevTools",
+      "Sentry",
+      "Netlify",
+      "recommendation systems",
+      "search relevance"
+    ],
+    "nice_to_have": [
+      "experience with Elasticsearch",
+      "personalization algorithms",
+      "user empathy",
+      "design collaboration"
+    ],
+    "responsibilities": [
+      "Own frontend architecture for product features",
+      "Optimize web performance (LCP, FID, CLS)",
+      "Drive accessibility (WCAG 2.1 AA) improvements",
+      "Build reusable component libraries"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.207814Z"
+  },
+  {
+    "job_id": "JD_FRO_MID_022",
+    "title": "Mid Frontend Engineer",
+    "role": "Frontend Engineer",
+    "seniority": "mid",
+    "domain": "saas",
+    "company_context": "B2B SaaS company building developer tools",
+    "experience_years": {
+      "min": 3,
+      "max": 5
+    },
+    "required_skills": [
+      "state management",
+      "responsive design",
+      "JavaScript",
+      "TypeScript",
+      "web performance optimization",
+      "Tailwind CSS",
+      "Vitest",
+      "Playwright",
+      "CI/CD",
+      "Chrome DevTools",
+      "Netlify"
+    ],
+    "preferred_skills": [
+      "HTML5",
+      "cross-browser compatibility",
+      "component architecture",
+      "Nuxt",
+      "Angular",
+      "Webpack",
+      "Vercel",
+      "PostCSS",
+      "usage metering",
+      "multi-tenancy architecture"
+    ],
+    "nice_to_have": [
+      "open-source contributions",
+      "developer experience (DX) mindset",
+      "user empathy",
+      "pixel-perfect implementation"
+    ],
+    "responsibilities": [
+      "Own frontend architecture for product features",
+      "Optimize web performance (LCP, FID, CLS)",
+      "Drive accessibility (WCAG 2.1 AA) improvements",
+      "Build reusable component libraries"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.207852Z"
+  },
+  {
+    "job_id": "JD_FRO_SEN_023",
+    "title": "Senior Frontend Engineer",
+    "role": "Frontend Engineer",
+    "seniority": "senior",
+    "domain": "media",
+    "company_context": "digital media company with content delivery at scale",
+    "experience_years": {
+      "min": 6,
+      "max": 10
+    },
+    "required_skills": [
+      "TypeScript",
+      "REST API integration",
+      "accessibility (WCAG)",
+      "state management",
+      "GraphQL clients",
+      "component architecture",
+      "Angular",
+      "Zustand",
+      "Playwright",
+      "styled-components",
+      "Git",
+      "CI/CD",
+      "Figma",
+      "Netlify"
+    ],
+    "preferred_skills": [
+      "HTML5",
+      "cross-browser compatibility",
+      "responsive design",
+      "CSS3",
+      "React Query",
+      "Vue.js",
+      "Tailwind CSS",
+      "Vercel",
+      "Lighthouse",
+      "PostCSS",
+      "content delivery networks",
+      "streaming pipelines"
+    ],
+    "nice_to_have": [
+      "experience with ad-tech",
+      "real-time analytics",
+      "user empathy",
+      "design collaboration"
+    ],
+    "responsibilities": [
+      "Define frontend architecture strategy and tech stack decisions",
+      "Lead performance and accessibility initiatives",
+      "Mentor frontend engineers and conduct design reviews",
+      "Collaborate with product leadership on technical feasibility"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [
+      "Prior experience mentoring or leading a technical team",
+      "Demonstrated influence on system-level design decisions"
+    ],
+    "generated_at": "2026-04-14T00:52:46.207890Z"
+  },
+  {
+    "job_id": "JD_FRO_SEN_024",
+    "title": "Senior Frontend Engineer",
+    "role": "Frontend Engineer",
+    "seniority": "senior",
+    "domain": "logistics",
+    "company_context": "supply chain and logistics platform optimizing global shipping",
+    "experience_years": {
+      "min": 6,
+      "max": 10
+    },
+    "required_skills": [
+      "web performance optimization",
+      "state management",
+      "REST API integration",
+      "accessibility (WCAG)",
+      "cross-browser compatibility",
+      "CSS3",
+      "Redux",
+      "Storybook",
+      "Nuxt",
+      "Zustand",
+      "Vercel",
+      "Sentry",
+      "ESLint",
+      "Vite"
+    ],
+    "preferred_skills": [
+      "HTML5",
+      "component architecture",
+      "GraphQL clients",
+      "JavaScript",
+      "Angular",
+      "Tailwind CSS",
+      "Next.js",
+      "Git",
+      "Figma",
+      "Webpack",
+      "route optimization",
+      "geospatial analysis"
+    ],
+    "nice_to_have": [
+      "knowledge of supply chain KPIs",
+      "experience with ERP systems",
+      "agile iteration",
+      "user empathy"
+    ],
+    "responsibilities": [
+      "Define frontend architecture strategy and tech stack decisions",
+      "Lead performance and accessibility initiatives",
+      "Mentor frontend engineers and conduct design reviews",
+      "Collaborate with product leadership on technical feasibility"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [
+      "Prior experience mentoring or leading a technical team",
+      "Demonstrated influence on system-level design decisions"
+    ],
+    "generated_at": "2026-04-14T00:52:46.207918Z"
+  },
+  {
+    "job_id": "JD_DEV_JUN_025",
+    "title": "Junior DevOps Engineer",
+    "role": "DevOps Engineer",
+    "seniority": "junior",
+    "domain": "fintech",
+    "company_context": "financial technology company processing millions of transactions daily",
+    "experience_years": {
+      "min": 0,
+      "max": 2
+    },
+    "required_skills": [
+      "bash scripting",
+      "disaster recovery planning",
+      "security hardening",
+      "ArgoCD",
+      "GitLab CI",
+      "ELK Stack",
+      "Grafana"
+    ],
+    "preferred_skills": [
+      "container orchestration",
+      "infrastructure as code",
+      "Packer",
+      "Pulumi",
+      "Kubernetes",
+      "Docker",
+      "regulatory compliance (PCI-DSS)",
+      "fraud detection"
+    ],
+    "nice_to_have": [
+      "knowledge of SWIFT",
+      "experience with payment gateways",
+      "runbook writing",
+      "cross-team infrastructure support"
+    ],
+    "responsibilities": [
+      "Maintain CI/CD pipelines and resolve build failures",
+      "Assist with infrastructure provisioning using Terraform",
+      "Monitor system health dashboards and escalate anomalies",
+      "Document runbooks for common operational tasks"
+    ],
+    "education": [
+      "BSc or equivalent in Computer Science, Engineering, or related field"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.207942Z"
+  },
+  {
+    "job_id": "JD_DEV_JUN_026",
+    "title": "Junior DevOps Engineer",
+    "role": "DevOps Engineer",
+    "seniority": "junior",
+    "domain": "healthtech",
+    "company_context": "digital health platform serving patients and clinicians",
+    "experience_years": {
+      "min": 0,
+      "max": 2
+    },
+    "required_skills": [
+      "cost optimization",
+      "disaster recovery planning",
+      "Linux administration",
+      "Pulumi",
+      "ArgoCD",
+      "Postgres",
+      "Docker"
+    ],
+    "preferred_skills": [
+      "incident management",
+      "infrastructure as code",
+      "Packer",
+      "Jenkins",
+      "Istio",
+      "Vault",
+      "patient data privacy",
+      "EHR integration"
+    ],
+    "nice_to_have": [
+      "HL7/FHIR experience",
+      "clinical workflow understanding",
+      "root-cause analysis",
+      "cross-team infrastructure support"
+    ],
+    "responsibilities": [
+      "Maintain CI/CD pipelines and resolve build failures",
+      "Assist with infrastructure provisioning using Terraform",
+      "Monitor system health dashboards and escalate anomalies",
+      "Document runbooks for common operational tasks"
+    ],
+    "education": [
+      "BSc or equivalent in Computer Science, Engineering, or related field"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.207962Z"
+  },
+  {
+    "job_id": "JD_DEV_MID_027",
+    "title": "Mid DevOps Engineer",
+    "role": "DevOps Engineer",
+    "seniority": "mid",
+    "domain": "e-commerce",
+    "company_context": "high-traffic e-commerce platform with global operations",
+    "experience_years": {
+      "min": 3,
+      "max": 5
+    },
+    "required_skills": [
+      "cost optimization",
+      "security hardening",
+      "incident management",
+      "disaster recovery planning",
+      "bash scripting",
+      "Packer",
+      "Pulumi",
+      "Helm",
+      "Nginx",
+      "GCP",
+      "Consul"
+    ],
+    "preferred_skills": [
+      "CI/CD design",
+      "networking fundamentals",
+      "container orchestration",
+      "GitLab CI",
+      "Ansible",
+      "Prometheus",
+      "Datadog",
+      "Docker",
+      "search relevance",
+      "inventory optimization"
+    ],
+    "nice_to_have": [
+      "experience with Elasticsearch",
+      "personalization algorithms",
+      "runbook writing",
+      "root-cause analysis"
+    ],
+    "responsibilities": [
+      "Design and manage Kubernetes clusters",
+      "Build and own CI/CD workflows end-to-end",
+      "Lead infrastructure cost optimization initiatives",
+      "Participate in on-call and drive incident postmortems"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.207983Z"
+  },
+  {
+    "job_id": "JD_DEV_MID_028",
+    "title": "Mid DevOps Engineer",
+    "role": "DevOps Engineer",
+    "seniority": "mid",
+    "domain": "saas",
+    "company_context": "B2B SaaS company building developer tools",
+    "experience_years": {
+      "min": 3,
+      "max": 5
+    },
+    "required_skills": [
+      "networking fundamentals",
+      "incident management",
+      "cost optimization",
+      "bash scripting",
+      "disaster recovery planning",
+      "Helm",
+      "ArgoCD",
+      "Packer",
+      "Istio",
+      "AWS",
+      "Postgres"
+    ],
+    "preferred_skills": [
+      "infrastructure as code",
+      "Linux administration",
+      "container orchestration",
+      "GitHub Actions",
+      "Jenkins",
+      "Vault",
+      "Datadog",
+      "ELK Stack",
+      "multi-tenancy architecture",
+      "usage metering"
+    ],
+    "nice_to_have": [
+      "open-source contributions",
+      "developer experience (DX) mindset",
+      "root-cause analysis",
+      "runbook writing"
+    ],
+    "responsibilities": [
+      "Design and manage Kubernetes clusters",
+      "Build and own CI/CD workflows end-to-end",
+      "Lead infrastructure cost optimization initiatives",
+      "Participate in on-call and drive incident postmortems"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.208002Z"
+  },
+  {
+    "job_id": "JD_DEV_SEN_029",
+    "title": "Senior DevOps Engineer",
+    "role": "DevOps Engineer",
+    "seniority": "senior",
+    "domain": "media",
+    "company_context": "digital media company with content delivery at scale",
+    "experience_years": {
+      "min": 6,
+      "max": 10
+    },
+    "required_skills": [
+      "SLO/SLA management",
+      "Linux administration",
+      "security hardening",
+      "disaster recovery planning",
+      "incident management",
+      "infrastructure as code",
+      "Jenkins",
+      "GitLab CI",
+      "Packer",
+      "ArgoCD",
+      "Datadog",
+      "Istio",
+      "Nginx",
+      "Postgres"
+    ],
+    "preferred_skills": [
+      "cost optimization",
+      "CI/CD design",
+      "networking fundamentals",
+      "bash scripting",
+      "Helm",
+      "GitHub Actions",
+      "Ansible",
+      "Kubernetes",
+      "Grafana",
+      "Prometheus",
+      "engagement metrics",
+      "streaming pipelines"
+    ],
+    "nice_to_have": [
+      "experience with ad-tech",
+      "real-time analytics",
+      "runbook writing",
+      "root-cause analysis"
+    ],
+    "responsibilities": [
+      "Define infrastructure architecture for reliability and scale",
+      "Lead platform engineering strategy",
+      "Drive security hardening and compliance initiatives",
+      "Mentor DevOps engineers and establish SRE culture"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [
+      "Prior experience mentoring or leading a technical team",
+      "Demonstrated influence on system-level design decisions"
+    ],
+    "generated_at": "2026-04-14T00:52:46.208025Z"
+  },
+  {
+    "job_id": "JD_DEV_SEN_030",
+    "title": "Senior DevOps Engineer",
+    "role": "DevOps Engineer",
+    "seniority": "senior",
+    "domain": "logistics",
+    "company_context": "supply chain and logistics platform optimizing global shipping",
+    "experience_years": {
+      "min": 6,
+      "max": 10
+    },
+    "required_skills": [
+      "infrastructure as code",
+      "SLO/SLA management",
+      "cost optimization",
+      "Linux administration",
+      "CI/CD design",
+      "container orchestration",
+      "Terraform",
+      "Ansible",
+      "GitHub Actions",
+      "ArgoCD",
+      "AWS",
+      "ELK Stack",
+      "Postgres",
+      "Kubernetes"
+    ],
+    "preferred_skills": [
+      "security hardening",
+      "disaster recovery planning",
+      "networking fundamentals",
+      "bash scripting",
+      "Packer",
+      "GitLab CI",
+      "Jenkins",
+      "Vault",
+      "Grafana",
+      "Nginx",
+      "IoT data integration",
+      "route optimization"
+    ],
+    "nice_to_have": [
+      "knowledge of supply chain KPIs",
+      "experience with ERP systems",
+      "root-cause analysis",
+      "on-call discipline"
+    ],
+    "responsibilities": [
+      "Define infrastructure architecture for reliability and scale",
+      "Lead platform engineering strategy",
+      "Drive security hardening and compliance initiatives",
+      "Mentor DevOps engineers and establish SRE culture"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [
+      "Prior experience mentoring or leading a technical team",
+      "Demonstrated influence on system-level design decisions"
+    ],
+    "generated_at": "2026-04-14T00:52:46.208050Z"
+  },
+  {
+    "job_id": "JD_DAT_JUN_031",
+    "title": "Junior Data Engineer",
+    "role": "Data Engineer",
+    "seniority": "junior",
+    "domain": "fintech",
+    "company_context": "financial technology company processing millions of transactions daily",
+    "experience_years": {
+      "min": 0,
+      "max": 2
+    },
+    "required_skills": [
+      "schema design",
+      "Python",
+      "batch processing",
+      "dbt",
+      "Apache Kafka",
+      "Terraform",
+      "dbt Cloud"
+    ],
+    "preferred_skills": [
+      "SQL",
+      "partitioning strategies",
+      "Apache Flink",
+      "PySpark",
+      "Snowflake",
+      "Looker",
+      "fraud detection",
+      "real-time processing"
+    ],
+    "nice_to_have": [
+      "knowledge of SWIFT",
+      "experience with payment gateways",
+      "documentation of pipelines",
+      "reliability engineering"
+    ],
+    "responsibilities": [
+      "Build ETL pipelines under senior guidance",
+      "Maintain existing data warehouse tables and schemas",
+      "Write data quality checks for ingestion pipelines",
+      "Document data lineage and transformation logic"
+    ],
+    "education": [
+      "BSc or equivalent in Computer Science, Engineering, or related field"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.208070Z"
+  },
+  {
+    "job_id": "JD_DAT_JUN_032",
+    "title": "Junior Data Engineer",
+    "role": "Data Engineer",
+    "seniority": "junior",
+    "domain": "healthtech",
+    "company_context": "digital health platform serving patients and clinicians",
+    "experience_years": {
+      "min": 0,
+      "max": 2
+    },
+    "required_skills": [
+      "SQL",
+      "data modeling",
+      "data quality assurance",
+      "Airflow",
+      "Prefect",
+      "Redshift",
+      "Looker"
+    ],
+    "preferred_skills": [
+      "stream processing",
+      "schema design",
+      "pandas",
+      "Apache Spark",
+      "PostgreSQL",
+      "Delta Lake",
+      "HIPAA compliance",
+      "patient data privacy"
+    ],
+    "nice_to_have": [
+      "HL7/FHIR experience",
+      "clinical workflow understanding",
+      "collaboration with analysts and data scientists",
+      "reliability engineering"
+    ],
+    "responsibilities": [
+      "Build ETL pipelines under senior guidance",
+      "Maintain existing data warehouse tables and schemas",
+      "Write data quality checks for ingestion pipelines",
+      "Document data lineage and transformation logic"
+    ],
+    "education": [
+      "BSc or equivalent in Computer Science, Engineering, or related field"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.208090Z"
+  },
+  {
+    "job_id": "JD_DAT_MID_033",
+    "title": "Mid Data Engineer",
+    "role": "Data Engineer",
+    "seniority": "mid",
+    "domain": "e-commerce",
+    "company_context": "high-traffic e-commerce platform with global operations",
+    "experience_years": {
+      "min": 3,
+      "max": 5
+    },
+    "required_skills": [
+      "stream processing",
+      "partitioning strategies",
+      "data modeling",
+      "Python",
+      "data warehousing",
+      "dbt",
+      "Apache Kafka",
+      "Prefect",
+      "Terraform",
+      "MySQL",
+      "dbt Cloud"
+    ],
+    "preferred_skills": [
+      "schema design",
+      "SQL",
+      "batch processing",
+      "Apache Spark",
+      "Airflow",
+      "Looker",
+      "AWS Glue",
+      "Apache Iceberg",
+      "recommendation systems",
+      "inventory optimization"
+    ],
+    "nice_to_have": [
+      "experience with Elasticsearch",
+      "personalization algorithms",
+      "data governance mindset",
+      "documentation of pipelines"
+    ],
+    "responsibilities": [
+      "Own end-to-end data pipelines from ingestion to serving",
+      "Design and implement data models for analytics use cases",
+      "Optimize pipeline performance and cost",
+      "Partner with data scientists and analysts to deliver clean datasets"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.208112Z"
+  },
+  {
+    "job_id": "JD_DAT_MID_034",
+    "title": "Mid Data Engineer",
+    "role": "Data Engineer",
+    "seniority": "mid",
+    "domain": "saas",
+    "company_context": "B2B SaaS company building developer tools",
+    "experience_years": {
+      "min": 3,
+      "max": 5
+    },
+    "required_skills": [
+      "data quality assurance",
+      "SQL",
+      "stream processing",
+      "ETL/ELT pipeline design",
+      "batch processing",
+      "pandas",
+      "Apache Flink",
+      "dbt",
+      "Redshift",
+      "Databricks",
+      "Fivetran"
+    ],
+    "preferred_skills": [
+      "data warehousing",
+      "schema design",
+      "data modeling",
+      "Prefect",
+      "Dagster",
+      "Delta Lake",
+      "Apache Iceberg",
+      "MySQL",
+      "multi-tenancy architecture",
+      "API-first design"
+    ],
+    "nice_to_have": [
+      "open-source contributions",
+      "developer experience (DX) mindset",
+      "reliability engineering",
+      "data governance mindset"
+    ],
+    "responsibilities": [
+      "Own end-to-end data pipelines from ingestion to serving",
+      "Design and implement data models for analytics use cases",
+      "Optimize pipeline performance and cost",
+      "Partner with data scientists and analysts to deliver clean datasets"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [],
+    "generated_at": "2026-04-14T00:52:46.208134Z"
+  },
+  {
+    "job_id": "JD_DAT_SEN_035",
+    "title": "Senior Data Engineer",
+    "role": "Data Engineer",
+    "seniority": "senior",
+    "domain": "media",
+    "company_context": "digital media company with content delivery at scale",
+    "experience_years": {
+      "min": 6,
+      "max": 10
+    },
+    "required_skills": [
+      "data quality assurance",
+      "stream processing",
+      "batch processing",
+      "Python",
+      "data modeling",
+      "ETL/ELT pipeline design",
+      "Apache Flink",
+      "pandas",
+      "Apache Kafka",
+      "PySpark",
+      "Terraform",
+      "MySQL",
+      "Delta Lake",
+      "Databricks"
+    ],
+    "preferred_skills": [
+      "schema design",
+      "partitioning strategies",
+      "SQL",
+      "data warehousing",
+      "Apache Spark",
+      "dbt",
+      "Airflow",
+      "Fivetran",
+      "Looker",
+      "Apache Iceberg",
+      "content delivery networks",
+      "streaming pipelines"
+    ],
+    "nice_to_have": [
+      "experience with ad-tech",
+      "real-time analytics",
+      "reliability engineering",
+      "documentation of pipelines"
+    ],
+    "responsibilities": [
+      "Architect the data platform strategy (lakehouse, warehouse)",
+      "Define data modeling and governance standards",
+      "Lead migration of legacy data systems",
+      "Mentor data engineers and drive data culture across teams"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [
+      "Prior experience mentoring or leading a technical team",
+      "Demonstrated influence on system-level design decisions"
+    ],
+    "generated_at": "2026-04-14T00:52:46.208160Z"
+  },
+  {
+    "job_id": "JD_DAT_SEN_036",
+    "title": "Senior Data Engineer",
+    "role": "Data Engineer",
+    "seniority": "senior",
+    "domain": "logistics",
+    "company_context": "supply chain and logistics platform optimizing global shipping",
+    "experience_years": {
+      "min": 6,
+      "max": 10
+    },
+    "required_skills": [
+      "Python",
+      "SQL",
+      "data warehousing",
+      "schema design",
+      "data modeling",
+      "stream processing",
+      "Airflow",
+      "Prefect",
+      "dbt",
+      "PySpark",
+      "Fivetran",
+      "Delta Lake",
+      "Apache Iceberg",
+      "Terraform"
+    ],
+    "preferred_skills": [
+      "data quality assurance",
+      "batch processing",
+      "partitioning strategies",
+      "ETL/ELT pipeline design",
+      "Apache Flink",
+      "pandas",
+      "Apache Spark",
+      "BigQuery",
+      "PostgreSQL",
+      "Redshift",
+      "route optimization",
+      "geospatial analysis"
+    ],
+    "nice_to_have": [
+      "knowledge of supply chain KPIs",
+      "experience with ERP systems",
+      "documentation of pipelines",
+      "data governance mindset"
+    ],
+    "responsibilities": [
+      "Architect the data platform strategy (lakehouse, warehouse)",
+      "Define data modeling and governance standards",
+      "Lead migration of legacy data systems",
+      "Mentor data engineers and drive data culture across teams"
+    ],
+    "education": [
+      "BSc preferred; equivalent experience accepted"
+    ],
+    "leadership_requirements": [
+      "Prior experience mentoring or leading a technical team",
+      "Demonstrated influence on system-level design decisions"
+    ],
+    "generated_at": "2026-04-14T00:52:46.208184Z"
+  }
+]
