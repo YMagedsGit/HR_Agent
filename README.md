@@ -275,3 +275,27 @@ Rank #2
 ## What This Project Taught
 
 Building this end to end covers the full ML engineering loop: structured data generation, label engineering, prompt-driven synthetic trace creation, instruction-tuning format design, QLoRA fine-tuning constraints, embedding-based retrieval, and batch inference pipeline design. Each component has a direct dependency on the one before it — changing the scoring rubric in `generate_resumes.py` propagates through the traces, the training signal, and the model's learned behavior.
+
+## What is next?
+
+For this to be an HR Agent, How?
+
+```
+User prompt: "Post a Data Scientist role and evaluate applicants"
+        ↓
+Agent posts job to LinkedIn/job board (tool call)
+        ↓
+Agent monitors and collects incoming CVs (tool call)
+        ↓
+Agent runs each CV through the evaluator (your current model)
+        ↓
+Agent shortlists top candidates and drafts interview invitations (tool call)
+        ↓
+Agent reports summary back to user
+```
+
+- A job posting tool (LinkedIn API, or simpler — just an email or Google Form)
+- A CV collection tool (email inbox reader, or an applicant form)
+- An orchestration framework like **LangChain** or **LlamaIndex** to chain the tools together
+- The fine-tuned evaluator sitting as one node inside that chain
+
